@@ -1,0 +1,19 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Raw local source reports & archives (excluded from public repo to protect privacy & legacy credentials)
+รายงานหุ่นยนต์ต่อสู้นาดเล็ก/
+Final+Trem+Project+Report_พรรคเบ....pdf
+รายงานฉบับสมบูรณ์_x3.pdf
+โครงงานคอมพิวเตอร์ม.ปลาย-โรงเรียนขุขันธ์-.pdf
+*.zip
