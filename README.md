@@ -94,7 +94,7 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 - **Problem Solved:** Enabled digital movie purchasing, automated bank slip verification (with graceful `Pending` fallback during API outages), library/playlist management, and business analytics backed by a 3NF relational database.
 - **Responsibilities:** Executed end-to-end **System Testing & Bug Reporting (QA)** across User and Admin portals (authentication, cart/checkout, slip verification, reviews, and dashboards) to identify and report functional and data-integrity defects.
 - **Tech Stack:** PostgreSQL (3NF, 17 tables, B-Tree Unique Indexes, `COUNT ... FILTER`), `bcrypt`, EasySlip API
-- **Links:** [Project Deep-Dive](projects/ONLINE-MOVIE-STORE/README.md) · Source Code: `Private / Not Publicly Hosted` · Demo Video: `[Insert Demo Video URL]`
+- **Links:** [Project Deep-Dive](projects/ONLINE-MOVIE-STORE/README.md) · Source Code: Private / Not Publicly Hosted
 
 <!-- Image / GIF Placeholder: Replace or add additional UI/test screenshots in projects/ONLINE-MOVIE-STORE/images/ -->
 <img src="projects/ONLINE-MOVIE-STORE/images/er_diagram.png" width="520" alt="Online Movie Store ER Diagram">
@@ -105,7 +105,7 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 - **Problem Solved:** Implemented a real-time interactive Pong game purely in digital hardware logic on an FPGA without a CPU or operating system.
 - **Responsibilities:** Performed **System Testing & Technical Documentation** on physical Basys 3 hardware—verifying VGA display output (640×480 @ 60 Hz), switch/button paddle controls, collision/scoring behavior, identifying defects, and compiling the final technical report.
 - **Tech Stack:** Basys 3 Artix-7 FPGA, Verilog HDL, Xilinx Vivado, VGA, 7-Segment Display
-- **Links:** [Project Deep-Dive](projects/FPGA-PONG/README.md) · [Demo Video (YouTube)](https://www.youtube.com/watch?v=Is-U1CZ4i60) · Source Code: `[Insert Source Code URL]`
+- **Links:** [Project Deep-Dive](projects/FPGA-PONG/README.md) · [Demo Video (YouTube)](https://www.youtube.com/watch?v=Is-U1CZ4i60)
 
 <!-- Image / GIF Placeholder: Replace with gameplay GIF in projects/FPGA-PONG/images/ if recorded later -->
 <img src="projects/FPGA-PONG/images/screen_gameplay.jpeg" width="480" alt="FPGA Pong Game VGA Output">
@@ -116,7 +116,7 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 - **Problem Solved:** Supported automated mushroom maturity inspection and environmental monitoring by housing a Raspberry Pi vision and sensor array in a repeatable mechanical structure.
 - **Responsibilities:** Collaborated on **SolidWorks 3D component and structural modeling**, **component layout & enclosure planning** (camera, ultrasonic sensor, Raspberry Pi, OLED, DHT11, and cable routing), **hardware integration planning**, and **physical prototype assembly**.
 - **Tech Stack:** SolidWorks (3D CAD), Raspberry Pi, USB Camera, Ultrasonic (`A02YYUW`), DHT11, SSD1306 OLED, YOLOv8 + DeepSort (Team)
-- **Links:** [Project Deep-Dive](projects/MUSHROOM-DETECTION/README.md) · Demo Video: `[Insert Demo Video URL]`
+- **Links:** [Project Deep-Dive](projects/MUSHROOM-DETECTION/README.md)
 
 <!-- Image / GIF Placeholder: Add live prototype GIF in projects/MUSHROOM-DETECTION/images/ if available -->
 <img src="projects/MUSHROOM-DETECTION/images/solidworks_assembly.png" width="480" alt="Mushroom Detection SolidWorks Assembly">

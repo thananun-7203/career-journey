@@ -67,7 +67,7 @@ Basys 3 On-Board Clock (100 MHz)
 ## Links
 
 - **Demo Video:** [YouTube — CPE222 Pong Game](https://www.youtube.com/watch?v=Is-U1CZ4i60)
-- **Source Code:** `[Insert Source Code URL if available]`
+<!-- Optional: Add source code URL here later -->
 
 ---
 

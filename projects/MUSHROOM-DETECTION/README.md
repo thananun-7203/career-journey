@@ -63,9 +63,7 @@ USB Camera + A02YYUW Ultrasonic Sensor + DHT11
 
 ---
 
-## Links
-
-- **CAD Files / Demo Video:** `[Insert CAD Archive or Demo Video URL if available]`
+<!-- Optional: Add CAD archive or demo video URL here later -->
 
 ---
 

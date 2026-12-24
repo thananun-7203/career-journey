@@ -80,7 +80,8 @@ Car Ignition OFF (No Power from Car Charger)
 ## Links
 
 - **Award:** Gold Medal — 13th Lower Northeastern SMTE Academic Conference (2023)
-- **Source Code / Demo Video:** `[Insert Sanitized Code or Demo Video URL if available]` *(Raw report omitted from public repo to protect legacy Wi-Fi/API credentials)*
+- **Code Archive:** Raw report omitted from public repository to protect legacy Wi-Fi/API credentials.
+<!-- Optional: Add sanitized source code or demo video URL here later -->
 
 ---
 

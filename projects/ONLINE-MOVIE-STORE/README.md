@@ -67,7 +67,7 @@ The database consists of 17 normalized tables in **Third Normal Form (3NF)** cov
 ## Links
 
 - **Source Repository:** Private / Not publicly hosted
-- **Demo Video:** `[Insert Demo Video URL if available]`
+<!-- Optional: Add demo video URL here later -->
 
 ---
 

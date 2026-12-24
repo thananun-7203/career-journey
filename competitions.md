@@ -14,10 +14,11 @@ This page records engineering competitions, awards, and extracurricular activiti
 - **Gold Medal — 70th National Student Arts & Crafts Competition (Regional Level, Computer Software Project)** — [IoT Flood Warning System](projects/FLOOD-WARNING-SYSTEM/README.md)  
   Designed the system architecture and programmed NodeMCU ESP8266 firmware integrating HC-SR04 ultrasonic sensing, I2C LCD readout, and 3-level LINE Notify flood alerts.
 
+<!-- Optional Activities, Clubs & Workshops: uncomment and fill in when ready -->
+<!--
 ## Activities, Clubs & Workshops
-
-<!-- Placeholder: Add university clubs, camps, hackathons, volunteer work, or workshops below -->
-- `[Activity / Club / Workshop Name]` (`[Year]`) — `[Your Role and Brief Summary]`
+- [Activity / Club / Workshop Name] ([Year]) — [Your Role and Brief Summary]
+-->
 
 ---
 

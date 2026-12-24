@@ -70,7 +70,7 @@ The robot structure was planned in SolidWorks with detailed manufacturing drawin
 ## Links
 
 - **Source Code (`.ino`):** Original firmware file not archived *(ESP32 + `ps5Controller.h` 3-wheel omni control documented in project report)*
-- **Demo Video:** `[Insert Competition Video URL if available]`
+<!-- Optional: Add competition video URL here later -->
 
 ---
 
