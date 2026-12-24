@@ -28,9 +28,9 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 
 | Category | Skills & Tools |
 |---|---|
-| **Programming Languages** | TypeScript, C / C++ (Arduino), SQL (PostgreSQL) |
+| **Programming Languages** | TypeScript, C / C++ (Arduino), SQL (PostgreSQL, MySQL) |
 | **Web & Backend** | React 19, Vite, Node.js, Express 5, REST API Design |
-| **Databases** | PostgreSQL (Cloud SQL, Relational Modeling & 3NF, SQL Migrations, ACID Transactions, `FOR UPDATE` Row Locks, Advisory Locks, Partial Unique Indexes, Aggregation & Reporting Queries, Data-Integrity Testing) |
+| **Databases** | PostgreSQL (Cloud SQL, Relational Modeling & 3NF, SQL Migrations, ACID Transactions, `FOR UPDATE` Row Locks, Advisory Locks, Partial Unique Indexes, Aggregation & Reporting Queries, Data-Integrity Testing), MySQL, pgAdmin |
 | **Testing, QA & DevOps** | Vitest, Supertest, React Testing Library, Playwright (E2E), TDD, Peer Code Review, Docker / Docker Compose, Git / GitHub, GitHub Actions CI/CD, Google Cloud Run |
 | **Embedded Systems & IoT** | NodeMCU ESP8266, Arduino Nano, Sensors (Ultrasonic HC-SR04, PIR, Force Sensor/FSR, DHT22), GPS (`GY-NEO6MV2` / `TinyGPSPlus`), I2C LCD, Relay Control, LINE Notify API |
 | **Mechanical, CAD & Fabrication** | SolidWorks (3D Component & Structural Modeling, Enclosure Layout), Lathe Machining, Metal Grinding, Electrical Soldering, Prototype Assembly |
