@@ -105,8 +105,9 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 - **Responsibilities:** Performed **System Testing & Technical Documentation** on physical Basys 3 hardware—verifying VGA display output (640×480 @ 60 Hz), switch/button paddle controls, collision/scoring behavior, identifying defects, and compiling the final technical report.
 - **Tech Stack:** Basys 3 Artix-7 FPGA, Verilog HDL, Xilinx Vivado, VGA, 7-Segment Display
 - **Links:** [Project Deep-Dive](projects/FPGA-PONG/README.md) · [Demo Video (YouTube)](https://www.youtube.com/watch?v=Is-U1CZ4i60) · Source Code: `[Insert Source Code URL]`
-- <!-- Image / GIF Placeholder: Add FPGA board / VGA gameplay photo or GIF at projects/FPGA-PONG/images/demo.gif -->
-  `[Insert FPGA Pong Hardware Photo or Gameplay GIF — projects/FPGA-PONG/images/]`
+
+<!-- Image / GIF Placeholder: Replace with gameplay GIF in projects/FPGA-PONG/images/ if recorded later -->
+<img src="projects/FPGA-PONG/images/screen_gameplay.jpeg" width="480" alt="FPGA Pong Game VGA Output">
 
 ---
 
