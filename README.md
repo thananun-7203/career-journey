@@ -1,8 +1,8 @@
-# [Your Full Name (EN)]
+# Thananan Krungtui
 
 **Computer Engineering Undergraduate | King Mongkut's University of Technology Thonburi (KMUTT)**  
-**Interests:** `[Target Roles — e.g., Full-Stack Development, Software Engineering, Embedded Systems & IoT]`  
-**Available for Internship:** `[Internship Period — e.g., June – July 2027 (2 Months)]`
+**Interests:** Software Engineering, Full-Stack Development, Networking, Embedded Systems & IoT  
+**Available for Internship:** June – July 2027 (2 Months)
 
 <!-- Optional Header Banner or Profile Photo: place image inside assets/ and uncomment below -->
 <!-- ![Portfolio Banner](assets/banner.png) -->
@@ -11,7 +11,7 @@
 
 ## About Me
 
-I am a Computer Engineering undergraduate at KMUTT with hands-on experience spanning full-stack web engineering (TypeScript, React, Express, PostgreSQL, Docker, CI/CD) and embedded/hardware prototyping (ESP8266, Arduino, SolidWorks, and workshop fabrication). I focus on building reliable, well-tested systems—from concurrency-safe database APIs to award-winning IoT safety prototypes. I am seeking an internship in `[Target Engineering Field]` where I can contribute to production engineering workflows and continue growing as a multidisciplinary engineer.
+I am a Computer Engineering undergraduate at KMUTT with hands-on experience spanning full-stack web engineering (TypeScript, React, Express, PostgreSQL, Docker, CI/CD) and embedded/hardware prototyping (ESP8266, Arduino, SolidWorks, and workshop fabrication). I focus on building reliable, well-tested systems—from concurrency-safe database APIs to award-winning IoT safety prototypes. I am seeking an internship in Software Engineering, Full-Stack Development, Networking, or Embedded Systems & IoT where I can contribute to production engineering workflows and continue growing as a multidisciplinary engineer.
 
 ---
 
@@ -19,8 +19,8 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 
 - **King Mongkut's University of Technology Thonburi (KMUTT)**
   - **Degree:** Bachelor of Engineering (B.Eng.) in Computer Engineering, Faculty of Engineering
-  - **Expected Graduation:** `[Expected Graduation Year]`
-  - **GPAX:** `[GPAX]`
+  - **Expected Graduation:** 2028
+  - **GPAX:** 3.20
 
 ---
 
@@ -34,7 +34,7 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 | **Testing, QA & DevOps** | Vitest, Supertest, React Testing Library, Playwright (E2E), TDD, Peer Code Review, Docker / Docker Compose, Git / GitHub, GitHub Actions CI/CD, Google Cloud Run |
 | **Embedded Systems & IoT** | NodeMCU ESP8266, Arduino Nano, Sensors (Ultrasonic HC-SR04, PIR, Force Sensor/FSR, DHT22), GPS (`GY-NEO6MV2` / `TinyGPSPlus`), I2C LCD, Relay Control, LINE Notify API |
 | **Mechanical, CAD & Fabrication** | SolidWorks (3D Component & Structural Modeling, Enclosure Layout), Lathe Machining, Metal Grinding, Electrical Soldering, Prototype Assembly |
-| **Languages** | `[e.g., Thai (Native), English (Working Proficiency)]` |
+| **Languages** | Thai (Native), English (Intermediate / Working Proficiency) |
 
 ---
 
@@ -121,8 +121,11 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 
 ---
 
+<!-- Optional Activities & Extracurriculars: uncomment and fill in when ready -->
+<!--
 ### Activities & Extracurriculars
-- `[Activity / Club / Camp / Workshop Name]` (`[Year]`) — `[Role & Brief Contribution]`
+- [Activity / Club / Camp / Workshop Name] ([Year]) — [Role & Brief Contribution]
+-->
 
 → Browse all 7 projects with full documentation in [projects.md](projects.md)
 
@@ -130,7 +133,7 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 
 ## Contact
 
-- **Email:** `[your.email@example.com]`
-- **Location:** `[Province, Thailand]`
+- **Email:** [thananan.krungtuy282548@gmail.com](mailto:thananan.krungtuy282548@gmail.com)
+- **Location:** Sisaket, Thailand
 - **GitHub:** [github.com/thananun-7203](https://github.com/thananun-7203)
-- **LinkedIn:** `[https://www.linkedin.com/in/your-profile]`
+<!-- Optional: Add LinkedIn profile URL once created, e.g.: - **LinkedIn:** [linkedin.com/in/your-handle](https://www.linkedin.com/in/your-handle) -->
