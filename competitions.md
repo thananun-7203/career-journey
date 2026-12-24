@@ -14,11 +14,14 @@ This page records engineering competitions, awards, and extracurricular activiti
 - **Gold Medal — 70th National Student Arts & Crafts Competition (Regional Level, Computer Software Project)** — [IoT Flood Warning System](projects/FLOOD-WARNING-SYSTEM/README.md)  
   Designed the system architecture and programmed NodeMCU ESP8266 firmware integrating HC-SR04 ultrasonic sensing, I2C LCD readout, and 3-level LINE Notify flood alerts.
 
-<!-- Optional Activities, Clubs & Workshops: uncomment and fill in when ready -->
-<!--
-## Activities, Clubs & Workshops
-- [Activity / Club / Workshop Name] ([Year]) — [Your Role and Brief Summary]
--->
+## Activities, Leadership & Athletics
+
+- **Joint Program on Physical World — SUTD × KMUTT (2025, 2026)**  
+  Collaborated in academic and cultural exchange activities with SUTD students from Singapore.
+- **Engineering Student Union (SMO RC) & Computer Engineering Student Organization — KMUTT**  
+  Served as **Residential College Program Representative** in the Computer Engineering Student Organization and organized student and faculty events with SMO RC, strengthening leadership, coordination, and teamwork.
+- **University Woodball Athlete — 51st Thailand University Games (Inthanin Games 2026)**  
+  Represented KMUTT as a varsity Woodball athlete at the national university competition, demonstrating discipline, focus, and time management alongside engineering coursework.
 
 ---
 

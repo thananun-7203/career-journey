@@ -28,12 +28,13 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 
 | Category | Skills & Tools |
 |---|---|
-| **Programming Languages** | TypeScript, C / C++ (Arduino), SQL (PostgreSQL, MySQL) |
+| **Programming Languages** | TypeScript, Python, C / C++ (Arduino), SQL (PostgreSQL, MySQL) |
 | **Web & Backend** | React 19, Vite, Node.js, Express 5, REST API Design |
 | **Databases** | PostgreSQL (Cloud SQL, Relational Modeling & 3NF, SQL Migrations, ACID Transactions, `FOR UPDATE` Row Locks, Advisory Locks, Partial Unique Indexes, Aggregation & Reporting Queries, Data-Integrity Testing), MySQL, pgAdmin |
-| **Testing, QA & DevOps** | Vitest, Supertest, React Testing Library, Playwright (E2E), TDD, Peer Code Review, Docker / Docker Compose, Git / GitHub, GitHub Actions CI/CD, Google Cloud Run |
-| **Embedded Systems & IoT** | NodeMCU ESP8266, Arduino Nano, Sensors (Ultrasonic HC-SR04, PIR, Force Sensor/FSR, DHT22), GPS (`GY-NEO6MV2` / `TinyGPSPlus`), I2C LCD, Relay Control, LINE Notify API |
+| **Testing, QA, DevOps & Systems** | Vitest, Supertest, React Testing Library, Playwright (E2E), TDD, Peer Code Review, Docker / Docker Compose, Git / GitHub, GitHub Actions CI/CD, Google Cloud Run, Ubuntu, Kali Linux |
+| **Embedded Systems & IoT** | NodeMCU ESP8266, Arduino Nano, Arduino IDE, Sensors (Ultrasonic HC-SR04, PIR, Force Sensor/FSR, DHT22), GPS (`GY-NEO6MV2` / `TinyGPSPlus`), I2C LCD, Relay Control, LINE Notify API |
 | **Mechanical, CAD & Fabrication** | SolidWorks (3D Component & Structural Modeling, Enclosure Layout), Lathe Machining, Metal Grinding, Electrical Soldering, Prototype Assembly |
+| **AI Developer Tools** | Claude Code, Codex, Gemini |
 | **Languages** | Thai (Native), English (Intermediate / Working Proficiency) |
 
 ---
@@ -123,11 +124,10 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 
 ---
 
-<!-- Optional Activities & Extracurriculars: uncomment and fill in when ready -->
-<!--
-### Activities & Extracurriculars
-- [Activity / Club / Camp / Workshop Name] ([Year]) — [Role & Brief Contribution]
--->
+### Activities & Leadership
+- **Joint Program on Physical World — SUTD × KMUTT (2025, 2026):** Collaborated in academic and cultural exchange activities with SUTD students from Singapore.
+- **Engineering Student Union (SMO RC) & Computer Engineering Student Organization — KMUTT:** Served as Residential College Program Representative in the Computer Engineering Student Organization and organized student and faculty events with SMO RC, strengthening leadership, coordination, and teamwork.
+- **University Woodball Athlete — 51st Thailand University Games (Inthanin Games 2026):** Represented KMUTT as a varsity Woodball athlete at the national university competition.
 
 → Browse all 7 projects with full documentation in [projects.md](projects.md)
 
