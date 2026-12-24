@@ -1,7 +1,7 @@
 # Thananan Krungtui
 
 **Computer Engineering Undergraduate | King Mongkut's University of Technology Thonburi (KMUTT)**  
-**Interests:** Software Engineering, Full-Stack Development, Networking, Embedded Systems & IoT  
+**Interests:** Software Engineering, Full-Stack & Database Systems, Networking, Embedded Systems & IoT  
 **Available for Internship:** June – July 2027 (2 Months)
 
 <!-- Optional Header Banner or Profile Photo: place image inside assets/ and uncomment below -->
@@ -11,7 +11,7 @@
 
 ## About Me
 
-I am a Computer Engineering undergraduate at KMUTT with hands-on experience spanning full-stack web engineering (TypeScript, React, Express, PostgreSQL, Docker, CI/CD) and embedded/hardware prototyping (ESP8266, Arduino, SolidWorks, and workshop fabrication). I focus on building reliable, well-tested systems—from concurrency-safe database APIs to award-winning IoT safety prototypes. I am seeking an internship in Software Engineering, Full-Stack Development, Networking, or Embedded Systems & IoT where I can contribute to production engineering workflows and continue growing as a multidisciplinary engineer.
+I am a Computer Engineering undergraduate at KMUTT with hands-on experience spanning full-stack web and database engineering (TypeScript, React, Express, PostgreSQL, Docker, CI/CD) as well as embedded/hardware prototyping (ESP8266, Arduino, SolidWorks, and workshop fabrication). I focus on building reliable, well-tested systems—from concurrency-safe PostgreSQL transactions, schema migrations, and reporting queries to award-winning IoT safety prototypes. I am seeking an internship in Software Engineering, Full-Stack Development, Database Systems, Networking, or Embedded Systems & IoT where I can contribute to production engineering workflows and continue growing as a multidisciplinary engineer.
 
 ---
 
@@ -30,7 +30,7 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 |---|---|
 | **Programming Languages** | TypeScript, C / C++ (Arduino), SQL (PostgreSQL) |
 | **Web & Backend** | React 19, Vite, Node.js, Express 5, REST API Design |
-| **Databases** | PostgreSQL (3NF Schema Design, SQL Migrations, `FOR UPDATE` Row Locks, Advisory Locks, Partial Unique Indexes) |
+| **Databases** | PostgreSQL (Cloud SQL, Relational Modeling & 3NF, SQL Migrations, ACID Transactions, `FOR UPDATE` Row Locks, Advisory Locks, Partial Unique Indexes, Aggregation & Reporting Queries, Data-Integrity Testing) |
 | **Testing, QA & DevOps** | Vitest, Supertest, React Testing Library, Playwright (E2E), TDD, Peer Code Review, Docker / Docker Compose, Git / GitHub, GitHub Actions CI/CD, Google Cloud Run |
 | **Embedded Systems & IoT** | NodeMCU ESP8266, Arduino Nano, Sensors (Ultrasonic HC-SR04, PIR, Force Sensor/FSR, DHT22), GPS (`GY-NEO6MV2` / `TinyGPSPlus`), I2C LCD, Relay Control, LINE Notify API |
 | **Mechanical, CAD & Fabrication** | SolidWorks (3D Component & Structural Modeling, Enclosure Layout), Lathe Machining, Metal Grinding, Electrical Soldering, Prototype Assembly |
@@ -81,7 +81,7 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 
 ### 1. TTworkshop — University Workshop Registration & Attendance System (2026)
 - **Problem Solved:** Eliminated manual workshop sign-ups, seat overbooking under concurrent registrations, and overlapping participant schedules across university events.
-- **Responsibilities:** Served as **Full-Stack Developer & Release / Peer Reviewer** (124+ commits in a 2-person team). Built features `F-02`–`F-09` (draft/publish, capacity-safe registration, advisory-lock schedule conflict guard, cancellation, manual closure/deadlines, atomic workshop editing, check-in, filtering, and attendance reporting) using Spec-Driven Development and TDD (**246/246 Vitest** + **41/41 Python** tests), reviewed PRs, and managed releases to `main`.
+- **Responsibilities:** Served as **Full-Stack Developer & Release / Peer Reviewer** (124+ commits in a 2-person team). Built features `F-02`–`F-09` including PostgreSQL schema migration (`005`), `FOR UPDATE` row-locked atomic seat/capacity updates, advisory-lock schedule conflict enforcement (`BR-05b`), bounded query filtering, and PostgreSQL attendance aggregation reports on Cloud SQL using Spec-Driven Development and TDD (**246/246 Vitest** + **41/41 Python** tests), reviewed PRs, and managed releases to `main`.
 - **Tech Stack:** TypeScript, React 19, Vite, Node.js, Express 5, PostgreSQL, Vitest, Playwright, Docker, GitHub Actions, Google Cloud Run
 - **Links:** [Source Code](https://github.com/cottonlnwza/TTworkshop) · [Project Deep-Dive](projects/TTWORKSHOP/README.md) · [Demo Video (YouTube)](https://www.youtube.com/watch?v=zLtdcPE5MYk)
 
@@ -92,7 +92,7 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 
 ### 2. Online Movie Store — Database System Project (2026)
 - **Problem Solved:** Enabled digital movie purchasing, automated bank slip verification (with graceful `Pending` fallback during API outages), library/playlist management, and business analytics backed by a 3NF relational database.
-- **Responsibilities:** Executed end-to-end **System Testing & Bug Reporting (QA)** across User and Admin portals (authentication, cart/checkout, slip verification, reviews, and dashboards) to identify and report functional and data-integrity defects.
+- **Responsibilities:** Executed end-to-end **Database QA, System Testing & Bug Reporting** across User and Admin portals—validating uniqueness constraints, duplicate payment-slip prevention, checkout/review workflows, and dashboard report accuracy to report functional and data-integrity defects.
 - **Tech Stack:** PostgreSQL (3NF, 17 tables, B-Tree Unique Indexes, `COUNT ... FILTER`), `bcrypt`, EasySlip API
 - **Links:** [Project Deep-Dive](projects/ONLINE-MOVIE-STORE/README.md) · Source Code: Private / Not Publicly Hosted
 
