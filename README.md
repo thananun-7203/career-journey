@@ -83,9 +83,10 @@ I am a Computer Engineering undergraduate at KMUTT with hands-on experience span
 - **Problem Solved:** Eliminated manual workshop sign-ups, seat overbooking under concurrent registrations, and overlapping participant schedules across university events.
 - **Responsibilities:** Served as **Full-Stack Developer & Release / Peer Reviewer** (124+ commits in a 2-person team). Built features `F-02`–`F-09` (draft/publish, capacity-safe registration, advisory-lock schedule conflict guard, cancellation, manual closure/deadlines, atomic workshop editing, check-in, filtering, and attendance reporting) using Spec-Driven Development and TDD (**246/246 Vitest** + **41/41 Python** tests), reviewed PRs, and managed releases to `main`.
 - **Tech Stack:** TypeScript, React 19, Vite, Node.js, Express 5, PostgreSQL, Vitest, Playwright, Docker, GitHub Actions, Google Cloud Run
-- **Links:** [Source Code](https://github.com/cottonlnwza/TTworkshop) · [Project Deep-Dive](projects/TTWORKSHOP/README.md) · Demo Video: `[Insert Demo Video URL]`
-- <!-- Image / GIF Placeholder: Add screenshot or demo GIF at projects/TTWORKSHOP/images/demo.gif and embed below -->
-  `[Insert TTworkshop UI Screenshot or Demo GIF — projects/TTWORKSHOP/images/]`
+- **Links:** [Source Code](https://github.com/cottonlnwza/TTworkshop) · [Project Deep-Dive](projects/TTWORKSHOP/README.md) · [Demo Video (YouTube)](https://www.youtube.com/watch?v=zLtdcPE5MYk)
+
+<!-- Image / GIF Placeholder: Replace with short demo GIF in projects/TTWORKSHOP/images/ if desired -->
+<img src="projects/TTWORKSHOP/images/participant_discovery.png" width="320" alt="TTworkshop Participant Discovery UI"> <img src="projects/TTWORKSHOP/images/attendance_summary.png" width="320" alt="TTworkshop Organizer Attendance Summary UI">
 
 ---
 

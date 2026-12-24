@@ -4,7 +4,7 @@ This index documents my academic, software engineering, embedded IoT, and hardwa
 
 ## 2026
 
-- [TTworkshop — University Workshop Registration & Attendance System](projects/TTWORKSHOP/README.md) — Full-stack TypeScript/React/Express/PostgreSQL platform engineered with Spec-Driven Development, TDD (246 Vitest + 41 Python tests), Docker, CI/CD, and Google Cloud Run. Role: Full-Stack Developer & Release/Peer Reviewer (124+ commits). CPE334 coursework. · [Source Code](https://github.com/cottonlnwza/TTworkshop)
+- [TTworkshop — University Workshop Registration & Attendance System](projects/TTWORKSHOP/README.md) — Full-stack TypeScript/React/Express/PostgreSQL platform engineered with Spec-Driven Development, TDD (246 Vitest + 41 Python tests), Docker, CI/CD, and Google Cloud Run. Role: Full-Stack Developer & Release/Peer Reviewer (124+ commits). CPE334 coursework. · [Source Code](https://github.com/cottonlnwza/TTworkshop) · [Demo Video](https://www.youtube.com/watch?v=zLtdcPE5MYk)
 - [Online Movie Store — Database System](projects/ONLINE-MOVIE-STORE/README.md) — Web movie marketplace backed by a 3NF PostgreSQL database (17 tables), EasySlip API payment verification with manual-pending fallback, and indexed report queries. Role: System Testing & Bug Reporting. CPE241 coursework.
 - [FPGA Pong Game](projects/FPGA-PONG/README.md) — Real-time Pong game running in pure Verilog hardware logic on a Basys 3 Artix-7 FPGA with 640×480 @ 60 Hz VGA output and 7-segment score display. Role: System Testing & Technical Documentation. CPE222 coursework. · [Demo Video](https://www.youtube.com/watch?v=Is-U1CZ4i60)
 
